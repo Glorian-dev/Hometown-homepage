@@ -1,0 +1,88 @@
+body{
+  font-family: "Cormorant", serif;
+  margin: 0;
+  font-size: 23px;
+}
+
+/* first section */
+
+.header{
+  text-align: center;
+  color: #ffff;
+  padding: 150px 0;
+  background: url("./images/background-picture.jpg");
+  background-size: cover;
+  background-position: center;
+
+}
+
+h1{
+  font-size: 3.5rem;
+}
+
+.lulea-span{
+  color: #d4a373;
+}
+
+.header-paragraph{
+  width: 500px;
+  margin: 15px auto;
+}
+
+/* second section*/
+
+.activities{
+  text-align: center;
+  padding: 50px 0;
+  background: #F7F2E8;
+  color: #3A1F4F;
+}
+
+.activities-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.activities-container img{
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 4px solid #CFE3D6;
+  box-shadow: 0 0 15px #4B5563;
+}
+
+.activities-container p{
+  padding: 0 20px;
+}
+
+/* Third swction */
+
+.guide-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background: #CFE3D6;
+  padding: 50px 0;
+  margin: 100px auto;
+  max-width: 700px;
+  border-radius: 10px;
+  border-bottom: 4px solid #3A1F4F;
+}
+
+.gude-description{
+  text-align: center;
+  color: #3A1F4F;
+}
+
+#quote-paragraph{
+  width: 300px;
+}
+
+.guide-section img{
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #3A1F4F;
+}
